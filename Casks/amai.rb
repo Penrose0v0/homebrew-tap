@@ -1,6 +1,6 @@
 cask "amai" do
-  version "0.1.0"
-  sha256 "4bd23d076f84f7bc4c26b2f8ff29b61d67e0d7085a718bea12f1aaec1922128e"
+  version "0.2.0"
+  sha256 "93684a2aa46c9795d15f4192294075748db58912b303356228e0428f42a63d54"
 
   url "https://github.com/Penrose0v0/Amai/releases/download/v#{version}/Amai-#{version}.zip"
   name "Amai"
